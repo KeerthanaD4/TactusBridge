@@ -21,6 +21,7 @@ TactusBridge is an inclusive web application designed to bridge the communicatio
 ✔️ **Text ↔ Speech**  
 ✔️ **Text ↔ Braille Language (dot pattern representation)**  
 ✔️ **Speech ↔ Text/Image**
+
 🚧 **In Progress**:
 - 🖼️ Braille Image ➜ Text/Speech
 
