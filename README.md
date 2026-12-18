@@ -41,8 +41,8 @@ TactusBridge is an inclusive web application designed to bridge the communicatio
 | Text       | Braille Image     | ✅ Completed |
 | Text       | Speech            | ✅ Completed |
 | Text       | Braille Language  | ✅ Completed |
+| Speech     | Text/Braille      | ✅ Completed |
 | Braille Image | Text/Speech     | 🚧 In Progress |
-| Speech     | Text/Braille      | 🚧 In Progress |
 
 
 ## ⚙️ Setup Instructions
